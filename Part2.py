@@ -74,18 +74,6 @@ def period_linear():
     return 2 * np.pi / omega
 
 # ==================== ЭКСПЕРИМЕНТАЛЬНЫЕ ДАННЫЕ ====================
-# ВСТАВЬТЕ ВАШИ ДАННЫЕ ИЗ EXCEL (Tracker) ЗДЕСЬ
-# Угол уже в радианах!
-
-experiments = [
-    # {"theta0_rad": 0.0873, "T_exp": None},   # 5° в радианах
-    # {"theta0_rad": 0.1745, "T_exp": None},   # 10°
-    # {"theta0_rad": 0.5236, "T_exp": None},   # 30°
-    # {"theta0_rad": 0.7854, "T_exp": None},   # 45°
-    # {"theta0_rad": 1.0472, "T_exp": None},   # 60°
-]
-
-# РАСКОММЕНТИРУЙТЕ И ЗАПОЛНИТЕ СВОИМИ ДАННЫМИ:
 experiments = [
      {"theta0_rad": 0.95, "T_exp": 1.8034},
      {"theta0_rad": 0.83, "T_exp": 1.7793},
