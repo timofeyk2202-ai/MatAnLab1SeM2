@@ -236,6 +236,5 @@ for n in n_values:
 
         print(f"{n:<6} {name:<25} {approx:<15.6f} {error:<15.6e} {teor:<15.6f}")
     print("-" * 70)
-plt.show
-plt.show
+plt.show()
 
